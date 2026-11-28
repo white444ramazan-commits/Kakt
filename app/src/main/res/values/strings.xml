@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bohdan Bridge AI</string>
+    <string name="accessibility_label">Bohdan Bridge — управление по разрешению</string>
+    <string name="accessibility_description">Выполняет команды из открытого чата только после подтверждения владельцем устройства.</string>
+</resources>

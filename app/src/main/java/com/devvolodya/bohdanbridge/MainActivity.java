@@ -285,10 +285,12 @@ public class MainActivity extends Activity {
         } else if ("direction".equals(name)) {
             properties.put("direction", new JSONObject().put("type", "string").put("enum", new JSONArray().put("up").put("down")));
         }
+        JSONArray requiredArray = new JSONArray();
+        for (String key : required) requiredArray.put(key);
         JSONObject params = new JSONObject()
                 .put("type", "object")
                 .put("properties", properties)
-                .put("required", new JSONArray(required))
+                .put("required", requiredArray)
                 .put("additionalProperties", false);
         return new JSONObject()
                 .put("type", "function")
